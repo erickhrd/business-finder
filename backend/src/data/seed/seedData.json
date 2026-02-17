@@ -1,0 +1,311 @@
+{
+  "businesses": [
+    {
+      "id": "biz-001",
+      "name": "Tony's Classic Barbershop",
+      "category": "Barbershop",
+      "address": "123 Main Street, Brooklyn, NY 11201",
+      "phone": "(718) 555-0123",
+      "websiteUrl": null,
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Family-owned since 1985, no online presence"
+    },
+    {
+      "id": "biz-002",
+      "name": "Golden Dragon Chinese Restaurant",
+      "category": "Restaurant",
+      "address": "456 Oak Avenue, Queens, NY 11375",
+      "phone": "(718) 555-0456",
+      "websiteUrl": "http://goldendragonny.geocities.com",
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Website from early 2000s, no HTTPS, not mobile-friendly"
+    },
+    {
+      "id": "biz-003",
+      "name": "Maria's Flower Boutique",
+      "category": "Florist",
+      "address": "789 Elm Street, Manhattan, NY 10001",
+      "phone": "(212) 555-0789",
+      "websiteUrl": null,
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Award-winning florist, relies solely on foot traffic"
+    },
+    {
+      "id": "biz-004",
+      "name": "AutoFix Pro Mechanics",
+      "category": "Auto Repair",
+      "address": "321 Industrial Blvd, Bronx, NY 10451",
+      "phone": "(718) 555-0321",
+      "websiteUrl": "http://www.autofixpro-bronx.com",
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Website exists but has broken links and outdated info"
+    },
+    {
+      "id": "biz-005",
+      "name": "Sunrise Yoga Studio",
+      "category": "Fitness",
+      "address": "555 Wellness Way, Brooklyn, NY 11215",
+      "phone": "(718) 555-0555",
+      "websiteUrl": "https://www.sunriseyogabrooklyn.com",
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Modern website, good SEO - likely not a lead"
+    },
+    {
+      "id": "biz-006",
+      "name": "Joe's Pizza Palace",
+      "category": "Restaurant",
+      "address": "999 Pizza Lane, Staten Island, NY 10301",
+      "phone": "(718) 555-0999",
+      "websiteUrl": null,
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Popular local pizza shop, no website, relies on word of mouth"
+    },
+    {
+      "id": "biz-007",
+      "name": "Thompson Law Office",
+      "category": "Legal Services",
+      "address": "100 Legal Plaza, Suite 500, Manhattan, NY 10005",
+      "phone": "(212) 555-0100",
+      "websiteUrl": "http://thompsonlaw.tripod.com",
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Established law firm with extremely outdated web presence"
+    },
+    {
+      "id": "biz-008",
+      "name": "Green Thumb Landscaping",
+      "category": "Landscaping",
+      "address": "222 Garden Road, Queens, NY 11427",
+      "phone": "(718) 555-0222",
+      "websiteUrl": null,
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "15 years in business, no digital presence"
+    },
+    {
+      "id": "biz-009",
+      "name": "Bella's Nail Salon",
+      "category": "Beauty Salon",
+      "address": "444 Beauty Blvd, Brooklyn, NY 11220",
+      "phone": "(718) 555-0444",
+      "websiteUrl": null,
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "High foot traffic area, no online booking system"
+    },
+    {
+      "id": "biz-010",
+      "name": "Brooklyn Brew Coffee",
+      "category": "Coffee Shop",
+      "address": "777 Hipster Ave, Brooklyn, NY 11211",
+      "phone": "(718) 555-0777",
+      "websiteUrl": "https://brooklynbrewcoffee.com",
+      "status": "pending",
+      "source": "seed",
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z",
+      "notes": "Has modern website with online ordering - not a lead"
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "eval-001",
+      "businessId": "biz-001",
+      "name": "Tony's Classic Barbershop",
+      "address": "123 Main Street, Brooklyn, NY 11201",
+      "businessCategory": "Barbershop",
+      "websiteExists": false,
+      "websiteOutdated": false,
+      "priorityScore": 0.92,
+      "recommendedAction": "Create professional 1-page website with online booking, service menu, and photo gallery",
+      "evaluatedAt": "2024-01-15T12:00:00.000Z",
+      "reasoning": {
+        "factors": [
+          "No website exists - high potential for new business",
+          "Barbershops benefit greatly from online booking",
+          "Long-established business indicates stability",
+          "Brooklyn location has high digital adoption rates"
+        ],
+        "websiteAnalysis": null
+      }
+    },
+    {
+      "id": "eval-002",
+      "businessId": "biz-002",
+      "name": "Golden Dragon Chinese Restaurant",
+      "address": "456 Oak Avenue, Queens, NY 11375",
+      "businessCategory": "Restaurant",
+      "websiteExists": true,
+      "websiteOutdated": true,
+      "priorityScore": 0.88,
+      "recommendedAction": "Replace outdated website with modern design, add online menu, ordering, and delivery integration",
+      "evaluatedAt": "2024-01-15T12:05:00.000Z",
+      "reasoning": {
+        "factors": [
+          "Website uses HTTP (not HTTPS) - security concern",
+          "Hosted on defunct platform (Geocities)",
+          "Not mobile-friendly",
+          "Restaurant websites need menu and ordering capabilities"
+        ],
+        "websiteAnalysis": {
+          "hasHttps": false,
+          "isMobileFriendly": false,
+          "hasClearCTA": false,
+          "hasContactInfo": true,
+          "designAge": "20+ years"
+        }
+      }
+    },
+    {
+      "id": "eval-003",
+      "businessId": "biz-003",
+      "name": "Maria's Flower Boutique",
+      "address": "789 Elm Street, Manhattan, NY 10001",
+      "businessCategory": "Florist",
+      "websiteExists": false,
+      "websiteOutdated": false,
+      "priorityScore": 0.85,
+      "recommendedAction": "Create elegant website showcasing arrangements with online ordering for delivery",
+      "evaluatedAt": "2024-01-15T12:10:00.000Z",
+      "reasoning": {
+        "factors": [
+          "No website despite Manhattan location",
+          "Florists heavily benefit from visual portfolios",
+          "Award-winning business has content to showcase",
+          "Online ordering essential for flower delivery"
+        ],
+        "websiteAnalysis": null
+      }
+    },
+    {
+      "id": "eval-005",
+      "businessId": "biz-005",
+      "name": "Sunrise Yoga Studio",
+      "address": "555 Wellness Way, Brooklyn, NY 11215",
+      "businessCategory": "Fitness",
+      "websiteExists": true,
+      "websiteOutdated": false,
+      "priorityScore": 0.15,
+      "recommendedAction": "No action needed - business has modern website with good SEO",
+      "evaluatedAt": "2024-01-15T12:15:00.000Z",
+      "reasoning": {
+        "factors": [
+          "Website uses HTTPS",
+          "Mobile-friendly responsive design",
+          "Clear CTAs for class booking",
+          "Good SEO and online presence"
+        ],
+        "websiteAnalysis": {
+          "hasHttps": true,
+          "isMobileFriendly": true,
+          "hasClearCTA": true,
+          "hasContactInfo": true,
+          "designAge": "Modern"
+        }
+      }
+    }
+  ],
+  "websites": [
+    {
+      "id": "web-001",
+      "businessId": "biz-001",
+      "content": {
+        "heroTitle": "Tony's Classic Barbershop",
+        "heroSubtitle": "Family-Owned Since 1985 | Brooklyn's Finest Cuts",
+        "sections": ["about", "services", "gallery", "reviews", "contact"],
+        "ctaText": "Book Your Appointment Today",
+        "aboutText": "For nearly four decades, Tony's Classic Barbershop has been the heart of Brooklyn's grooming scene. Founded by Tony Rossi Sr. in 1985, our shop combines old-school charm with modern techniques. Every haircut is a craft, every shave is an experience.",
+        "services": [
+          { "name": "Classic Haircut", "price": "$25", "description": "Traditional cut with hot towel finish" },
+          { "name": "Beard Trim", "price": "$15", "description": "Precision beard shaping and conditioning" },
+          { "name": "Hot Shave", "price": "$35", "description": "Straight razor shave with hot towels" },
+          { "name": "Kid's Cut", "price": "$18", "description": "Patient, friendly service for young ones" }
+        ],
+        "contactInfo": {
+          "phone": "(718) 555-0123",
+          "address": "123 Main Street, Brooklyn, NY 11201",
+          "hours": "Mon-Sat: 9AM-7PM, Sun: 10AM-4PM"
+        },
+        "reviews": [
+          { "author": "Mike R.", "rating": 5, "text": "Best barbershop in Brooklyn. Tony and his team are masters of their craft." },
+          { "author": "James L.", "rating": 5, "text": "Been coming here for 15 years. Wouldn't trust anyone else with my hair." }
+        ]
+      },
+      "sourceCode": null,
+      "templateUsed": "business-starter",
+      "createdAt": "2024-01-16T10:00:00.000Z",
+      "updatedAt": "2024-01-16T10:00:00.000Z"
+    }
+  ],
+  "deployments": [
+    {
+      "id": "deploy-001",
+      "businessId": "biz-001",
+      "siteUrl": "https://tonys-classic-barbershop.netlify.app",
+      "repoUrl": null,
+      "provider": "netlify",
+      "status": "deployed",
+      "lastDeployed": "2024-01-16T11:00:00.000Z",
+      "deploymentLog": [
+        "Site generated successfully",
+        "Assets optimized",
+        "Deployed to Netlify CDN",
+        "SSL certificate provisioned"
+      ]
+    }
+  ],
+  "workflowLogs": [
+    {
+      "id": "log-001",
+      "businessId": "biz-001",
+      "step": "ingestion",
+      "data": { "source": "seed", "fieldsNormalized": true },
+      "timestamp": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "log-002",
+      "businessId": "biz-001",
+      "step": "evaluation",
+      "data": { "agentDecision": "high_priority_lead", "scoreBreakdown": { "noWebsite": 0.4, "category": 0.3, "location": 0.22 } },
+      "timestamp": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "id": "log-003",
+      "businessId": "biz-001",
+      "step": "website_generation",
+      "data": { "contentGenerated": true, "codeGenerated": true, "template": "business-starter" },
+      "timestamp": "2024-01-16T10:00:00.000Z"
+    },
+    {
+      "id": "log-004",
+      "businessId": "biz-001",
+      "step": "deployment",
+      "data": { "provider": "netlify", "url": "https://tonys-classic-barbershop.netlify.app" },
+      "timestamp": "2024-01-16T11:00:00.000Z"
+    }
+  ]
+}
